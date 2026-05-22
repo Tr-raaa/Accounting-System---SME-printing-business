@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0a3323;
+  --color-olive: #839958;
+  --color-cream: #f7f4d5;
+  --color-rose: #d3968c;
+  --color-teal: #105666;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  @apply bg-cream text-primary antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-olive/30 rounded-full hover:bg-olive/50 transition-colors;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+@layer base {
+  *:focus-visible {
+    @apply outline-none ring-2 ring-olive/50 ring-offset-2 ring-offset-cream;
+  }
+}
+
+@layer components {
+  .page-enter {
+    animation: pageEnter 0.35s ease-out forwards;
+  }
+
+  .card-interactive {
+    @apply transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5;
+  }
+
+  .skeleton {
+    @apply bg-gradient-to-r from-cream via-white to-cream bg-[length:200%_100%] animate-shimmer rounded-lg;
+  }
+}
+
+@layer utilities {
+  .border-3 {
+    border-width: 3px;
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 1.5s ease-in-out infinite;
+}

@@ -2,7 +2,6 @@
 
 
 | Layer | Technology |
-|---|---|
 | **Frontend** | React 18, React Router v6, Tailwind CSS v3, Axios, Chart.js |
 | **Backend** | Node.js, Express.js (ESM), PostgreSQL (`pg` driver) |
 | **Dev Tools** | Vite (frontend bundler), Nodemon (backend auto-reload) |
@@ -42,6 +41,7 @@ pratama_print_up/
 │
 └── database/
     └── schema.sql              # Full schema + chart of accounts seed data
+
 
 ## Database Setup
 
@@ -94,7 +94,6 @@ CORS_ORIGIN=*
 OWNER_PASSWORD=owner123
 ```
 
----
 
 ## Running the App
 
@@ -290,5 +289,7 @@ All endpoints are prefixed with `/api`.
 | POST | `/owner/capital` | Record capital contribution |
 | POST | `/owner/drawing` | Record owner drawing |
 
-#   A c c o u n t i n g - S y s t e m - - - S M E - p r i n t i n g - b u s i n e s s  
- 
+
+## Kontributor Project 
+- Athira Tsaabitha
+- Theresa Purba
